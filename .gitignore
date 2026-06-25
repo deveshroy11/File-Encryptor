@@ -1,0 +1,9 @@
+# Build output
+xor_encryptor
+
+# Generated files
+encrypted.txt
+
+# Large files
+vmlinux
+vmlinux.b64
